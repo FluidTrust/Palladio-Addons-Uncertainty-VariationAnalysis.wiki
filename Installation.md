@@ -11,7 +11,7 @@ Clone the repository we are located right now and checkout the branch "prototype
 ![grafik](https://user-images.githubusercontent.com/22868197/192204451-4de2e062-3df0-46d9-841d-d8230cd5095d.png)
 
 5. Click on "Browse...", navigate to the Palladio-Addons-Uncertainty-VariationAnalysis repository and select required.p2f.
-Unselect "Install latest version of selected software".
+Uncheck "Install latest version of selected software".
 ![grafik](https://user-images.githubusercontent.com/22868197/192205523-12231db1-2827-48f8-ac84-536a319d3ed6.png)
 
 
