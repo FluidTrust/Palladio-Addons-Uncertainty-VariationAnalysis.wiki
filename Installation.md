@@ -25,7 +25,7 @@ Uncheck "Install latest version of selected software".
 10. Click "Install anyway" on the security warning dialog.
 11. Restart Eclipse once promted to apply the software update.
 12. Import the three repositories in the following order via File > Import > General > Existing Projects > Browse. First import "Palladio-Addons-DataFlowConfidentiality-Java" then "Palladio-Addons-Uncertainty-VariationCreation" and last "Palladio-Addons-Uncertainty-VariationAnalysis". Always select the root folder and then click on Finish. Click Cancel if any Marketplace solutions pop up.
-13. In the Project Explorer navigate to edu.kit.kastel.dsis.fluidtrust.uncertainty.variation.analysis > src > edu.kit.kastel.dsis.fluidtrust.uncertainty.variation.analysis. Right click UncertaintyAnalysisWorkflow > Run as > Java Application
+13. In the Project Explorer navigate to edu.kit.kastel.dsis.fluidtrust.uncertainty.variation.analysis > src > edu.kit.kastel.dsis.fluidtrust.uncertainty.variation.analysis. Right click UncertaintyAnalysisWorkflow > Run as > Java Application.
 
 ![grafik](https://user-images.githubusercontent.com/22868197/192209927-9f3d71e8-da08-46e1-b1ed-e67b34486f9e.png)
 
